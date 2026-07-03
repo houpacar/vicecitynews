@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personnages — Descriptions — Vice City News</title>
+<meta name="description" content="Fiches descriptives des personnages de GTA 6 : protagonistes, personnages secondaires, antagonistes et faune.">
+<link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg-scene"></div>
+<div class="bg-grid"></div>
+
+<div class="demo-banner">🚧 Site de démonstration — contenu placeholder en attendant les vraies actualités GTA 6.</div>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo-mark.svg" alt="" class="logo-mark">
+      <span class="vc">VICE CITY</span><span class="news">NEWS</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Accueil</a></li>
+        <li><a href="actualites.html" class="nav-link">Actualités</a></li>
+        <li><a href="guides.html" class="nav-link">Guides</a></li>
+        <li><a href="astuces.html" class="nav-link">Astuces</a></li>
+        <li class="nav-item dropdown open">
+          <a href="descriptions.html" class="nav-link active">Descriptions</a>
+          <div class="dropdown-menu">
+            <a href="descriptions-armes.html">Armes</a>
+            <a href="descriptions-vehicules.html">Véhicules</a>
+            <a href="descriptions-maps.html">Maps</a>
+            <a href="descriptions-items.html">Items</a>
+            <a href="descriptions-personnages.html">Personnages</a>
+            <a href="descriptions-missions.html">Missions</a>
+          </div>
+        </li>
+        <li><a href="videos.html" class="nav-link">Vidéos</a></li>
+        <li><a href="forum.html" class="nav-link">Forum</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section style="padding-bottom:0;">
+    <div class="container">
+      <p style="color:var(--text-dim); font-size:13px; margin-bottom:14px;"><a href="descriptions.html" style="color:var(--cyan);">Descriptions</a> / Personnages</p>
+      <div class="section-head">
+        <div>
+          <h2>Personnages</h2>
+          <p>Protagonistes, personnages secondaires, antagonistes et faune de l'univers de GTA 6.</p>
+        </div>
+      </div>
+      <div class="filters" data-target="#persos-list .card">
+        <button class="filter-chip active" data-filter="all">Tous</button>
+        <button class="filter-chip" data-filter="protagoniste">Protagonistes</button>
+        <button class="filter-chip" data-filter="secondaire">Secondaires</button>
+        <button class="filter-chip" data-filter="antagoniste">Antagonistes</button>
+        <button class="filter-chip" data-filter="faune">Faune &amp; animaux</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="persos-list" style="padding-top:0;">
+    <div class="container">
+      <div class="grid grid-4">
+        <div class="card item-card" data-category="protagoniste">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></div>
+          <h3>Protagoniste principal — exemple</h3>
+          <p class="category">Protagoniste · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="protagoniste">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></div>
+          <h3>Duo protagoniste — exemple</h3>
+          <p class="category">Protagoniste · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="secondaire">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2 21c0-3.6 3-6.5 7-6.5s7 2.9 7 6.5"/></svg></div>
+          <h3>Allié / complice — exemple</h3>
+          <p class="category">Secondaire · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="secondaire">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.6"/><path d="M2 21c0-3.6 3-6.5 7-6.5s7 2.9 7 6.5"/></svg></div>
+          <h3>Contact / fixeur — exemple</h3>
+          <p class="category">Secondaire · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="antagoniste">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div>
+          <h3>Chef de gang rival — exemple</h3>
+          <p class="category">Antagoniste · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="antagoniste">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div>
+          <h3>Figure du pouvoir local — exemple</h3>
+          <p class="category">Antagoniste · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="faune">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10c0-3 2-5 4-5s3 1.5 4 1.5S14 5 16 5s4 2 4 5c0 5-4 9-8 9s-8-4-8-9z"/></svg></div>
+          <h3>Alligator — exemple</h3>
+          <p class="category">Faune · fiche à venir</p>
+        </div>
+        <div class="card item-card" data-category="faune">
+          <div class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10c0-3 2-5 4-5s3 1.5 4 1.5S14 5 16 5s4 2 4 5c0 5-4 9-8 9s-8-4-8-9z"/></svg></div>
+          <h3>Chien de compagnie — exemple</h3>
+          <p class="category">Faune · fiche à venir</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:14px;">
+          <img src="assets/img/logo-mark.svg" alt="" class="logo-mark">
+          <span class="vc">VICE CITY</span><span class="news">NEWS</span>
+        </div>
+        <p>Site communautaire indépendant dédié à l'actualité, aux guides et à la communauté de GTA 6.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="astuces.html">Astuces</a></li>
+          <li><a href="videos.html">Vidéos</a></li>
+          <li><a href="forum.html">Forum</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Descriptions</h4>
+        <ul>
+          <li><a href="descriptions-armes.html">Armes</a></li>
+          <li><a href="descriptions-vehicules.html">Véhicules</a></li>
+          <li><a href="descriptions-maps.html">Maps</a></li>
+          <li><a href="descriptions-items.html">Items</a></li>
+          <li><a href="descriptions-personnages.html">Personnages</a></li>
+          <li><a href="descriptions-missions.html">Missions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Communauté</h4>
+        <ul>
+          <li><a href="forum.html">Forum</a></li>
+          <li><a href="#">Discord (bientôt)</a></li>
+          <li><a href="#">X / Twitter (bientôt)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      <p><strong>Vice City News</strong> est un site de fans indépendant, non-officiel et non affilié à Rockstar Games, Take-Two Interactive ou toute entité liée. « Grand Theft Auto », « GTA » et « Vice City » sont des marques déposées de leurs propriétaires respectifs. Les informations publiées proviennent de sources publiques et sont fournies à titre informatif uniquement. Aucun visuel, logo ou média protégé par le droit d'auteur de Rockstar Games n'est utilisé sur ce site.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vice City News</span>
+      <span>Contenu de démonstration</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
