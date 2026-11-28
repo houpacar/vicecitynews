@@ -1096,3 +1096,5 @@ section { padding: 96px 0; }
 .released-title { font-size: 20px; font-weight: 700; margin: 12px 0 6px; }
 .released-banner a { color: var(--cyan); }
 .released-banner .countdown-note { font-size: 15px; color: var(--text-muted); margin-top: 8px; }
+
+.src-unique { font-size: 0.85em; color: var(--text-dim); font-style: italic; white-space: nowrap; }
