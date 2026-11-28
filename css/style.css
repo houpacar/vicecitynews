@@ -1089,3 +1089,10 @@ section { padding: 96px 0; }
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 .source-note .tag { margin-right: 8px; }
+
+/* ---------- Bandeau « disponible » (remplace le compte à rebours après la sortie) ---------- */
+.released-banner { max-width: 760px; margin: 34px auto 0; padding: 22px 18px; text-align: center; border: 1px solid var(--border-glow); border-radius: var(--radius); background: rgba(255,255,255,0.04); }
+.released-tag { display: inline-block; padding: 4px 14px; border-radius: 999px; font-size: 12px; letter-spacing: 2px; font-weight: 700; color: #0d0221; background: linear-gradient(90deg, #00e5ff, #ff2fd0); }
+.released-title { font-size: 20px; font-weight: 700; margin: 12px 0 6px; }
+.released-banner a { color: var(--cyan); }
+.released-banner .countdown-note { font-size: 15px; color: var(--text-muted); margin-top: 8px; }
